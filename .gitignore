@@ -1,0 +1,21 @@
+# SystemVerilog project
+*.vcd
+*.vvp
+*_sim
+*.log
+
+# Simulation outputs
+sim/*.vcd
+sim/*.vvp
+sim/*_sim
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
